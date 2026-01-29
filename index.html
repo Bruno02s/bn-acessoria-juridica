@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B&N Assessoria e Consultoria Jurídica | Fortaleza-CE</title>
+    <meta name="description" content="B&N Assessoria e Consultoria Jurídica - Soluções jurídicas personalizadas em Fortaleza-CE. Excelência, ética e compromisso com seus direitos.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                            950: '#0a0a0a',
+                        }
+                    },
+                    fontFamily: {
+                        'serif': ['Cormorant Garamond', 'Georgia', 'serif'],
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #171717;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #404040;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #525252;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Selection */
+        ::selection {
+            background: #404040;
+            color: #fff;
+        }
+
+        /* Reveal animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Stagger children */
+        .stagger-children > * {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .stagger-children.active > *:nth-child(1) { transition-delay: 0.1s; }
+        .stagger-children.active > *:nth-child(2) { transition-delay: 0.2s; }
+        .stagger-children.active > *:nth-child(3) { transition-delay: 0.3s; }
+        .stagger-children.active > *:nth-child(4) { transition-delay: 0.4s; }
+        .stagger-children.active > *:nth-child(5) { transition-delay: 0.5s; }
+        .stagger-children.active > *:nth-child(6) { transition-delay: 0.6s; }
+        .stagger-children.active > * {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Underline effect */
+        .link-underline {
+            position: relative;
+        }
+        .link-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: currentColor;
+            transition: width 0.3s ease;
+        }
+        .link-underline:hover::after {
+            width: 100%;
+        }
+
+        /* Image reveal */
+        .img-reveal {
+            position: relative;
+            overflow: hidden;
+        }
+        .img-reveal::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: #171717;
+            transform: scaleX(1);
+            transform-origin: right;
+            transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .img-reveal.active::after {
+            transform: scaleX(0);
+        }
+
+        /* Mobile menu */
+        .mobile-menu {
+            clip-path: circle(0% at calc(100% - 40px) 40px);
+            transition: clip-path 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .mobile-menu.active {
+            clip-path: circle(150% at calc(100% - 40px) 40px);
+        }
+
+        /* Scale animation for cards */
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+        }
+
+        /* Smooth image zoom */
+        .img-zoom {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .group:hover .img-zoom {
+            transform: scale(1.05);
+        }
+
+        /* Form styles */
+        .form-input {
+            background: transparent;
+            border-bottom: 1px solid #404040;
+            transition: border-color 0.3s ease;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #fff;
+        }
+        .form-input::placeholder {
+            color: #525252;
+        }
+
+        /* Counter */
+        .counter-number {
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+<body class="bg-primary-950 text-white font-sans antialiased">
+    
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="container mx-auto px-6 lg:px-12">
+            <nav class="flex items-center justify-between h-20 lg:h-24">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-2 group">
+                    <svg class="w-8 h-8 text-white transition-transform duration-300 group-hover:scale-110" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L8 6H4v2l8 8 8-8V6h-4L12 2zm0 2.83L14.17 7H16v.59L12 11.59 8 7.59V7h1.83L12 4.83zM4 12v2h16v-2H4zm0 4v2h16v-2H4z"/>
+                    </svg>
+                    <div class="font-serif tracking-wide">
+                        <span class="text-2xl lg:text-3xl font-semibold">B</span>
+                        <span class="text-xl lg:text-2xl font-normal text-primary-400">&</span>
+                        <span class="text-2xl lg:text-3xl font-semibold">N</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-12">
+                    <a href="#home" class="text-sm tracking-wider uppercase text-primary-300 hover:text-white transition-colors link-underline">Início</a>
+                    <a href="#about" class="text-sm tracking-wider uppercase text-primary-300 hover:text-white transition-colors link-underline">Sobre</a>
+                    <a href="#services" class="text-sm tracking-wider uppercase text-primary-300 hover:text-white transition-colors link-underline">Atuação</a>
+                    <a href="#team" class="text-sm tracking-wider uppercase text-primary-300 hover:text-white transition-colors link-underline">Equipe</a>
+                    <a href="#contact" class="text-sm tracking-wider uppercase text-primary-300 hover:text-white transition-colors link-underline">Contato</a>
+                </div>
+
+                <!-- CTA Desktop -->
+                <a href="#contact" class="hidden lg:inline-flex items-center border border-white/20 hover:border-white hover:bg-white hover:text-primary-950 px-6 py-3 text-sm tracking-wider uppercase transition-all duration-300">
+                    Consulta
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button id="menuBtn" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center space-y-1.5 z-50">
+                    <span class="menu-line w-6 h-px bg-white transition-all duration-300"></span>
+                    <span class="menu-line w-6 h-px bg-white transition-all duration-300"></span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu fixed inset-0 bg-primary-950 lg:hidden flex items-center justify-center">
+            <div class="text-center space-y-8">
+                <a href="#home" class="block text-3xl font-serif tracking-wide text-white hover:text-primary-300 transition-colors">Início</a>
+                <a href="#about" class="block text-3xl font-serif tracking-wide text-white hover:text-primary-300 transition-colors">Sobre</a>
+                <a href="#services" class="block text-3xl font-serif tracking-wide text-white hover:text-primary-300 transition-colors">Atuação</a>
+                <a href="#team" class="block text-3xl font-serif tracking-wide text-white hover:text-primary-300 transition-colors">Equipe</a>
+                <a href="#contact" class="block text-3xl font-serif tracking-wide text-white hover:text-primary-300 transition-colors">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-primary-950 via-primary-900/50 to-primary-950"></div>
+            <div class="absolute inset-0 opacity-[0.02]" style="background-image: url('data:image/svg+xml,%3Csvg width=%2260%22 height=%2260%22 viewBox=%220 0 60 60%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cg fill=%22none%22 fill-rule=%22evenodd%22%3E%3Cg fill=%22%23ffffff%22 fill-opacity=%221%22%3E%3Cpath d=%22M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        </div>
+
+        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left Content -->
+                <div class="max-w-2xl">
+                    <!-- Overline -->
+                    <div class="flex items-center space-x-4 mb-8 reveal">
+                        <div class="w-12 h-px bg-white/40"></div>
+                        <span class="text-sm tracking-[0.3em] uppercase text-primary-400">Assessoria e Consultoria Jurídica</span>
+                    </div>
+
+                    <!-- Main Title -->
+                    <h1 class="font-serif text-5xl md:text-6xl lg:text-7xl font-medium leading-[1.1] mb-8 reveal" style="transition-delay: 0.1s;">
+                        Defendemos seus<br>
+                        <span class="italic text-primary-300">direitos</span> com<br>
+                        excelência
+                    </h1>
+
+                    <!-- Description -->
+                    <p class="text-primary-400 text-lg md:text-xl max-w-xl leading-relaxed mb-12 reveal" style="transition-delay: 0.2s;">
+                        Há mais de 15 anos oferecendo soluções jurídicas personalizadas 
+                        com ética, dedicação e compromisso em Fortaleza e região.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 reveal" style="transition-delay: 0.3s;">
+                        <a href="#contact" class="group inline-flex items-center justify-center bg-white text-primary-950 px-8 py-4 text-sm tracking-wider uppercase font-medium hover:bg-primary-100 transition-colors">
+                            Agende uma Consulta
+                            <svg class="w-4 h-4 ml-3 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                        <a href="#services" class="inline-flex items-center justify-center border border-white/20 px-8 py-4 text-sm tracking-wider uppercase hover:border-white/60 transition-colors">
+                            Conheça nossos serviços
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Logo -->
+                <div class="hidden lg:flex justify-center items-center reveal" style="transition-delay: 0.2s;">
+                    <div class="relative">
+                        <!-- Logo Container -->
+                        <div class="text-center">
+                            <!-- Balança Icon -->
+                            <svg class="w-24 h-24 mx-auto mb-6 text-white opacity-90" viewBox="0 0 100 100" fill="currentColor">
+                                <!-- Topo da balança -->
+                                <circle cx="50" cy="8" r="4"/>
+                                <!-- Haste vertical -->
+                                <rect x="48" y="12" width="4" height="30"/>
+                                <!-- Barra horizontal -->
+                                <rect x="15" y="40" width="70" height="3"/>
+                                <!-- Correntes esquerda -->
+                                <rect x="18" y="43" width="2" height="20"/>
+                                <!-- Correntes direita -->
+                                <rect x="80" y="43" width="2" height="20"/>
+                                <!-- Prato esquerdo -->
+                                <path d="M5 65 Q19 60 33 65 L30 68 Q19 64 8 68 Z"/>
+                                <!-- Prato direito -->
+                                <path d="M67 65 Q81 60 95 65 L92 68 Q81 64 70 68 Z"/>
+                                <!-- Base -->
+                                <rect x="35" y="85" width="30" height="4"/>
+                                <rect x="46" y="70" width="8" height="15"/>
+                            </svg>
+                            
+                            <!-- B&N Text -->
+                            <div class="font-serif mb-4">
+                                <span class="text-8xl font-semibold text-white">B</span>
+                                <span class="text-6xl font-normal text-primary-400 mx-1">&</span>
+                                <span class="text-8xl font-semibold text-white">N</span>
+                            </div>
+                            
+                            <!-- Subtitle -->
+                            <div class="space-y-1">
+                                <p class="text-primary-300 text-xl tracking-[0.2em] uppercase font-light">Assessoria e Consultoria</p>
+                                <p class="text-white text-2xl tracking-[0.3em] uppercase font-medium">Jurídica</p>
+                            </div>
+                        </div>
+
+                        <!-- Decorative border -->
+                        <div class="absolute -inset-12 border border-white/10 pointer-events-none"></div>
+                        <div class="absolute -inset-16 border border-white/5 pointer-events-none"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2">
+            <a href="#about" class="flex flex-col items-center text-primary-500 hover:text-white transition-colors">
+                <span class="text-xs tracking-widest uppercase mb-3">Scroll</span>
+                <div class="w-px h-12 bg-gradient-to-b from-white/60 to-transparent"></div>
+            </a>
+        </div>
+
+        <!-- Side Info -->
+        <div class="hidden xl:flex absolute right-12 top-1/2 -translate-y-1/2 flex-col items-center space-y-6">
+            <a href="https://www.instagram.com" target="_blank" class="text-primary-500 hover:text-white transition-colors">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" class="text-primary-500 hover:text-white transition-colors">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://wa.me/5585999999999" target="_blank" class="text-primary-500 hover:text-white transition-colors">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <div class="w-px h-16 bg-white/20"></div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 border-y border-white/10">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 stagger-children">
+                <div class="text-center">
+                    <div class="font-serif text-4xl lg:text-5xl font-medium mb-2 counter-number" data-target="500">0</div>
+                    <div class="text-primary-500 text-sm tracking-wider uppercase">Clientes Atendidos</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-serif text-4xl lg:text-5xl font-medium mb-2 counter-number" data-target="15">0</div>
+                    <div class="text-primary-500 text-sm tracking-wider uppercase">Anos de Experiência</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-serif text-4xl lg:text-5xl font-medium mb-2 counter-number" data-target="98">0</div>
+                    <div class="text-primary-500 text-sm tracking-wider uppercase">% de Satisfação</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-serif text-4xl lg:text-5xl font-medium mb-2 counter-number" data-target="1200">0</div>
+                    <div class="text-primary-500 text-sm tracking-wider uppercase">Casos de Sucesso</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 lg:py-32">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+                <!-- Image -->
+                <div class="relative reveal">
+                    <div class="img-reveal">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Escritório B&N" 
+                             class="w-full h-[500px] lg:h-[600px] object-cover grayscale">
+                    </div>
+                    <!-- Overlay text -->
+                    <div class="absolute -bottom-8 -right-8 bg-primary-950 p-8 border border-white/10">
+                        <div class="font-serif text-5xl font-medium">15+</div>
+                        <div class="text-primary-400 text-sm tracking-wider uppercase mt-1">Anos de atuação</div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div>
+                    <span class="text-sm tracking-[0.3em] uppercase text-primary-500 reveal">Sobre nós</span>
+                    <h2 class="font-serif text-4xl lg:text-5xl font-medium mt-4 mb-8 reveal" style="transition-delay: 0.1s;">
+                        Compromisso com a<br>
+                        <span class="italic">justiça</span> e seus direitos
+                    </h2>
+                    
+                    <div class="space-y-6 text-primary-400 leading-relaxed reveal" style="transition-delay: 0.2s;">
+                        <p>
+                            A <strong class="text-white">B&N Assessoria e Consultoria Jurídica</strong> nasceu 
+                            da união de dois advogados comprometidos com a excelência e a ética profissional.
+                        </p>
+                        <p>
+                            Nossa missão é proporcionar atendimento jurídico de alta qualidade, 
+                            construindo relações de confiança através de transparência e resultados consistentes.
+                        </p>
+                        <p>
+                            Atuamos em diversas áreas do direito, sempre com foco nas necessidades 
+                            específicas de cada cliente, oferecendo soluções personalizadas e eficientes.
+                        </p>
+                    </div>
+
+                    <!-- Values -->
+                    <div class="grid grid-cols-2 gap-6 mt-12 reveal" style="transition-delay: 0.3s;">
+                        <div class="border-l border-white/20 pl-6">
+                            <h4 class="font-medium text-lg mb-2">Ética</h4>
+                            <p class="text-primary-500 text-sm">Princípios inegociáveis em cada atuação</p>
+                        </div>
+                        <div class="border-l border-white/20 pl-6">
+                            <h4 class="font-medium text-lg mb-2">Transparência</h4>
+                            <p class="text-primary-500 text-sm">Comunicação clara em todas as etapas</p>
+                        </div>
+                        <div class="border-l border-white/20 pl-6">
+                            <h4 class="font-medium text-lg mb-2">Excelência</h4>
+                            <p class="text-primary-500 text-sm">Busca constante pelos melhores resultados</p>
+                        </div>
+                        <div class="border-l border-white/20 pl-6">
+                            <h4 class="font-medium text-lg mb-2">Dedicação</h4>
+                            <p class="text-primary-500 text-sm">Compromisso total com cada cliente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 lg:py-32 bg-primary-900/30">
+        <div class="container mx-auto px-6 lg:px-12">
+            <!-- Header -->
+            <div class="max-w-2xl mb-16 lg:mb-24">
+                <span class="text-sm tracking-[0.3em] uppercase text-primary-500 reveal">Áreas de Atuação</span>
+                <h2 class="font-serif text-4xl lg:text-5xl font-medium mt-4 reveal" style="transition-delay: 0.1s;">
+                    Soluções jurídicas<br>
+                    <span class="italic">especializadas</span>
+                </h2>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 stagger-children">
+                <!-- Service 1 -->
+                <div class="card-hover bg-primary-950 p-8 lg:p-12 group">
+                    <div class="text-4xl font-serif text-primary-700 mb-6">01</div>
+                    <h3 class="font-serif text-2xl font-medium mb-4 group-hover:text-primary-200 transition-colors">Direito de Família</h3>
+                    <p class="text-primary-500 leading-relaxed mb-6">
+                        Divórcio, pensão alimentícia, guarda de filhos, inventário e planejamento sucessório.
+                    </p>
+                    <ul class="space-y-2 text-sm text-primary-600">
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Divórcio Consensual e Litigioso
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Guarda e Regulamentação de Visitas
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Inventário e Partilha de Bens
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card-hover bg-primary-950 p-8 lg:p-12 group">
+                    <div class="text-4xl font-serif text-primary-700 mb-6">02</div>
+                    <h3 class="font-serif text-2xl font-medium mb-4 group-hover:text-primary-200 transition-colors">Direito Trabalhista</h3>
+                    <p class="text-primary-500 leading-relaxed mb-6">
+                        Reclamações trabalhistas, rescisões, acordos e recursos em todas as instâncias.
+                    </p>
+                    <ul class="space-y-2 text-sm text-primary-600">
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Rescisão Indireta
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Horas Extras e Adicionais
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Assédio Moral e Sexual
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card-hover bg-primary-950 p-8 lg:p-12 group">
+                    <div class="text-4xl font-serif text-primary-700 mb-6">03</div>
+                    <h3 class="font-serif text-2xl font-medium mb-4 group-hover:text-primary-200 transition-colors">Direito Civil</h3>
+                    <p class="text-primary-500 leading-relaxed mb-6">
+                        Contratos, responsabilidade civil, cobranças e indenizações por danos.
+                    </p>
+                    <ul class="space-y-2 text-sm text-primary-600">
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Elaboração de Contratos
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Ações de Cobrança
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Danos Morais e Materiais
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="card-hover bg-primary-950 p-8 lg:p-12 group">
+                    <div class="text-4xl font-serif text-primary-700 mb-6">04</div>
+                    <h3 class="font-serif text-2xl font-medium mb-4 group-hover:text-primary-200 transition-colors">Direito do Consumidor</h3>
+                    <p class="text-primary-500 leading-relaxed mb-6">
+                        Defesa dos seus direitos nas relações de consumo e ações contra empresas.
+                    </p>
+                    <ul class="space-y-2 text-sm text-primary-600">
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Produtos com Defeito
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Cobranças Indevidas
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Negativação Indevida
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="card-hover bg-primary-950 p-8 lg:p-12 group">
+                    <div class="text-4xl font-serif text-primary-700 mb-6">05</div>
+                    <h3 class="font-serif text-2xl font-medium mb-4 group-hover:text-primary-200 transition-colors">Direito Imobiliário</h3>
+                    <p class="text-primary-500 leading-relaxed mb-6">
+                        Compra e venda, locação, usucapião e regularização de imóveis.
+                    </p>
+                    <ul class="space-y-2 text-sm text-primary-600">
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Contratos Imobiliários
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Usucapião
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Ações de Despejo
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="card-hover bg-primary-950 p-8 lg:p-12 group">
+                    <div class="text-4xl font-serif text-primary-700 mb-6">06</div>
+                    <h3 class="font-serif text-2xl font-medium mb-4 group-hover:text-primary-200 transition-colors">Direito Previdenciário</h3>
+                    <p class="text-primary-500 leading-relaxed mb-6">
+                        Aposentadorias, benefícios por incapacidade e revisões junto ao INSS.
+                    </p>
+                    <ul class="space-y-2 text-sm text-primary-600">
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Aposentadoria
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            Auxílio-Doença
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-1 h-1 bg-white/40 rounded-full mr-3"></span>
+                            BPC/LOAS
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-24 lg:py-32">
+        <div class="container mx-auto px-6 lg:px-12">
+            <!-- Header -->
+            <div class="max-w-2xl mb-16 lg:mb-24">
+                <span class="text-sm tracking-[0.3em] uppercase text-primary-500 reveal">Nossa Equipe</span>
+                <h2 class="font-serif text-4xl lg:text-5xl font-medium mt-4 reveal" style="transition-delay: 0.1s;">
+                    Profissionais<br>
+                    <span class="italic">qualificados</span>
+                </h2>
+            </div>
+
+            <!-- Team Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-children">
+                <!-- Member 1 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Dr. Bruno Santos" 
+                             class="w-full h-[400px] object-cover object-top grayscale img-zoom">
+                        <div class="absolute inset-0 bg-primary-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 border border-white/40 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                                    <i class="fab fa-linkedin-in text-sm"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 border border-white/40 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                                    <i class="fas fa-envelope text-sm"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium">Dr. Bruno Santos</h3>
+                    <p class="text-primary-500 mt-1">Sócio Fundador</p>
+                    <p class="text-primary-600 text-sm mt-2">OAB/CE 12.345 · Especialista em Direito Civil e Família</p>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Dra. Natália Oliveira" 
+                             class="w-full h-[400px] object-cover object-top grayscale img-zoom">
+                        <div class="absolute inset-0 bg-primary-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 border border-white/40 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                                    <i class="fab fa-linkedin-in text-sm"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 border border-white/40 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                                    <i class="fas fa-envelope text-sm"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium">Dra. Natália Oliveira</h3>
+                    <p class="text-primary-500 mt-1">Sócia Fundadora</p>
+                    <p class="text-primary-600 text-sm mt-2">OAB/CE 12.346 · Especialista em Direito Trabalhista</p>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Dr. Lucas Mendes" 
+                             class="w-full h-[400px] object-cover object-top grayscale img-zoom">
+                        <div class="absolute inset-0 bg-primary-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 border border-white/40 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                                    <i class="fab fa-linkedin-in text-sm"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 border border-white/40 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                                    <i class="fas fa-envelope text-sm"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium">Dr. Lucas Mendes</h3>
+                    <p class="text-primary-500 mt-1">Advogado Associado</p>
+                    <p class="text-primary-600 text-sm mt-2">OAB/CE 12.347 · Especialista em Direito Previdenciário</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 lg:py-32 bg-primary-900/30">
+        <div class="container mx-auto px-6 lg:px-12">
+            <!-- Header -->
+            <div class="max-w-2xl mb-16">
+                <span class="text-sm tracking-[0.3em] uppercase text-primary-500 reveal">Depoimentos</span>
+                <h2 class="font-serif text-4xl lg:text-5xl font-medium mt-4 reveal" style="transition-delay: 0.1s;">
+                    O que dizem nossos<br>
+                    <span class="italic">clientes</span>
+                </h2>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="grid lg:grid-cols-3 gap-8 stagger-children">
+                <!-- Testimonial 1 -->
+                <div class="border border-white/10 p-8 lg:p-10">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                    </div>
+                    <p class="text-primary-300 leading-relaxed mb-8">
+                        "Excelente atendimento. Dr. Bruno resolveu meu caso de divórcio com muita 
+                        competência e sensibilidade. Recomendo a todos que precisam de um advogado de confiança."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary-800 rounded-full flex items-center justify-center mr-4">
+                            <span class="font-medium">MC</span>
+                        </div>
+                        <div>
+                            <div class="font-medium">Maria Clara S.</div>
+                            <div class="text-primary-600 text-sm">Cliente desde 2022</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="border border-white/10 p-8 lg:p-10">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                    </div>
+                    <p class="text-primary-300 leading-relaxed mb-8">
+                        "Ganhei minha causa trabalhista graças à equipe da B&N. Profissionais sérios, 
+                        comprometidos e que realmente se importam com o cliente. Muito obrigado!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary-800 rounded-full flex items-center justify-center mr-4">
+                            <span class="font-medium">JP</span>
+                        </div>
+                        <div>
+                            <div class="font-medium">João Pedro M.</div>
+                            <div class="text-primary-600 text-sm">Cliente desde 2023</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="border border-white/10 p-8 lg:p-10">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                        <i class="fas fa-star text-white text-sm"></i>
+                    </div>
+                    <p class="text-primary-300 leading-relaxed mb-8">
+                        "Consegui minha aposentadoria após anos de luta. A Dra. Natália foi incansável e 
+                        me manteve informada durante todo o processo. Escritório nota 10!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary-800 rounded-full flex items-center justify-center mr-4">
+                            <span class="font-medium">AF</span>
+                        </div>
+                        <div>
+                            <div class="font-medium">Ana Francisca L.</div>
+                            <div class="text-primary-600 text-sm">Cliente desde 2021</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 lg:py-32 border-y border-white/10">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="max-w-4xl mx-auto text-center reveal">
+                <h2 class="font-serif text-4xl lg:text-6xl font-medium mb-8">
+                    Precisa de<br>
+                    <span class="italic">assessoria jurídica?</span>
+                </h2>
+                <p class="text-primary-400 text-lg mb-12 max-w-2xl mx-auto">
+                    Entre em contato conosco para uma avaliação gratuita do seu caso. 
+                    Estamos prontos para defender seus direitos.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/5585999999999?text=Olá! Gostaria de agendar uma consulta." 
+                       target="_blank"
+                       class="group inline-flex items-center justify-center bg-white text-primary-950 px-8 py-4 text-sm tracking-wider uppercase font-medium hover:bg-primary-100 transition-colors">
+                        <i class="fab fa-whatsapp mr-3 text-lg"></i>
+                        WhatsApp
+                    </a>
+                    <a href="tel:+5585999999999" 
+                       class="inline-flex items-center justify-center border border-white/20 px-8 py-4 text-sm tracking-wider uppercase hover:border-white/60 transition-colors">
+                        <i class="fas fa-phone-alt mr-3"></i>
+                        Ligar Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 lg:py-32">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 lg:gap-24">
+                <!-- Info -->
+                <div>
+                    <span class="text-sm tracking-[0.3em] uppercase text-primary-500 reveal">Contato</span>
+                    <h2 class="font-serif text-4xl lg:text-5xl font-medium mt-4 mb-12 reveal" style="transition-delay: 0.1s;">
+                        Entre em<br>
+                        <span class="italic">contato</span>
+                    </h2>
+
+                    <div class="space-y-8 reveal" style="transition-delay: 0.2s;">
+                        <!-- Address -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-primary-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-1">Endereço</h4>
+                                <p class="text-primary-500">Fortaleza - CE, Brasil</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone-alt text-primary-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-1">Telefone</h4>
+                                <p class="text-primary-500">(85) 9 9999-9999</p>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope text-primary-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-1">E-mail</h4>
+                                <p class="text-primary-500">contato@bnassessoria.com.br</p>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-primary-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-1">Horário</h4>
+                                <p class="text-primary-500">Segunda a Sexta: 8h às 18h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="mt-12 reveal" style="transition-delay: 0.3s;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.3242080756474!2d-38.49440308571479!3d-3.797081596187879!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c74fb23d9dac73%3A0x264f1a4fbc3b218b!2sB%20%26%20N%20Assessoria%20e%20Consultoria%20Jur%C3%ADdica!5e0!3m2!1spt-BR!2sbr!4v1706500000000!5m2!1spt-BR!2sbr"
+                            width="100%" 
+                            height="250" 
+                            style="border:0; filter: grayscale(1) invert(1);" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="reveal" style="transition-delay: 0.2s;">
+                    <form id="contactForm" class="space-y-8">
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div>
+                                <label class="block text-sm tracking-wider uppercase text-primary-500 mb-3">Nome *</label>
+                                <input type="text" required
+                                       class="form-input w-full bg-transparent py-3 text-white"
+                                       placeholder="Seu nome completo">
+                            </div>
+                            <div>
+                                <label class="block text-sm tracking-wider uppercase text-primary-500 mb-3">Telefone *</label>
+                                <input type="tel" required id="phoneInput"
+                                       class="form-input w-full bg-transparent py-3 text-white"
+                                       placeholder="(85) 9 9999-9999">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm tracking-wider uppercase text-primary-500 mb-3">E-mail *</label>
+                            <input type="email" required
+                                   class="form-input w-full bg-transparent py-3 text-white"
+                                   placeholder="seu@email.com">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm tracking-wider uppercase text-primary-500 mb-3">Área de Interesse</label>
+                            <select class="form-input w-full bg-transparent py-3 text-white cursor-pointer">
+                                <option value="" class="bg-primary-950">Selecione uma área</option>
+                                <option value="familia" class="bg-primary-950">Direito de Família</option>
+                                <option value="trabalhista" class="bg-primary-950">Direito Trabalhista</option>
+                                <option value="civil" class="bg-primary-950">Direito Civil</option>
+                                <option value="consumidor" class="bg-primary-950">Direito do Consumidor</option>
+                                <option value="imobiliario" class="bg-primary-950">Direito Imobiliário</option>
+                                <option value="previdenciario" class="bg-primary-950">Direito Previdenciário</option>
+                                <option value="outro" class="bg-primary-950">Outro</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm tracking-wider uppercase text-primary-500 mb-3">Mensagem *</label>
+                            <textarea required rows="5"
+                                      class="form-input w-full bg-transparent py-3 text-white resize-none"
+                                      placeholder="Descreva brevemente seu caso..."></textarea>
+                        </div>
+
+                        <div class="flex items-start">
+                            <input type="checkbox" required id="privacy" class="mt-1 mr-3 accent-white">
+                            <label for="privacy" class="text-primary-500 text-sm">
+                                Concordo com a Política de Privacidade e autorizo o contato.
+                            </label>
+                        </div>
+
+                        <button type="submit" 
+                                class="group w-full bg-white text-primary-950 py-4 text-sm tracking-wider uppercase font-medium hover:bg-primary-100 transition-colors flex items-center justify-center">
+                            Enviar Mensagem
+                            <svg class="w-4 h-4 ml-3 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-white/10">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L8 6H4v2l8 8 8-8V6h-4L12 2zm0 2.83L14.17 7H16v.59L12 11.59 8 7.59V7h1.83L12 4.83zM4 12v2h16v-2H4zm0 4v2h16v-2H4z"/>
+                        </svg>
+                        <div class="font-serif tracking-wide">
+                            <span class="text-2xl font-semibold">B</span>
+                            <span class="text-xl text-primary-400">&</span>
+                            <span class="text-2xl font-semibold">N</span>
+                        </div>
+                    </div>
+                    <p class="text-primary-500 max-w-sm leading-relaxed">
+                        Assessoria e Consultoria Jurídica comprometida com a excelência 
+                        e a defesa dos seus direitos.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="font-medium mb-6">Navegação</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-primary-500 hover:text-white transition-colors">Início</a></li>
+                        <li><a href="#about" class="text-primary-500 hover:text-white transition-colors">Sobre</a></li>
+                        <li><a href="#services" class="text-primary-500 hover:text-white transition-colors">Atuação</a></li>
+                        <li><a href="#team" class="text-primary-500 hover:text-white transition-colors">Equipe</a></li>
+                        <li><a href="#contact" class="text-primary-500 hover:text-white transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-medium mb-6">Contato</h4>
+                    <ul class="space-y-3 text-primary-500">
+                        <li>Fortaleza - CE</li>
+                        <li>(85) 9 9999-9999</li>
+                        <li>contato@bnassessoria.com.br</li>
+                    </ul>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                            <i class="fab fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                            <i class="fab fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-white hover:text-primary-950 transition-all">
+                            <i class="fab fa-whatsapp text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-primary-600 text-sm">
+                    © 2026 B&N Assessoria e Consultoria Jurídica. Todos os direitos reservados.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0 text-sm text-primary-600">
+                    <a href="#" class="hover:text-white transition-colors">Política de Privacidade</a>
+                    <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/5585999999999?text=Olá! Gostaria de agendar uma consulta." 
+       target="_blank" 
+       class="fixed bottom-8 right-8 z-50 w-14 h-14 bg-white text-primary-950 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script>
+        // Reveal on scroll
+        const reveals = document.querySelectorAll('.reveal, .stagger-children, .img-reveal');
+        
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        reveals.forEach(el => revealObserver.observe(el));
+
+        // Header scroll
+        const header = document.getElementById('header');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.classList.add('bg-primary-950/95', 'backdrop-blur-md');
+            } else {
+                header.classList.remove('bg-primary-950/95', 'backdrop-blur-md');
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Mobile menu
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuLines = document.querySelectorAll('.menu-line');
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        let menuOpen = false;
+
+        menuBtn.addEventListener('click', () => {
+            menuOpen = !menuOpen;
+            mobileMenu.classList.toggle('active');
+            
+            if (menuOpen) {
+                menuLines[0].style.transform = 'rotate(45deg) translate(4px, 4px)';
+                menuLines[1].style.transform = 'rotate(-45deg) translate(0px, 0px)';
+            } else {
+                menuLines[0].style.transform = '';
+                menuLines[1].style.transform = '';
+            }
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuOpen = false;
+                mobileMenu.classList.remove('active');
+                menuLines[0].style.transform = '';
+                menuLines[1].style.transform = '';
+            });
+        });
+
+        // Counter animation
+        const counters = document.querySelectorAll('.counter-number');
+        
+        const animateCounter = (counter) => {
+            const target = +counter.getAttribute('data-target');
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            
+            const update = () => {
+                current += step;
+                if (current < target) {
+                    counter.textContent = Math.floor(current);
+                    requestAnimationFrame(update);
+                } else {
+                    counter.textContent = target + '+';
+                }
+            };
+            update();
+        };
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(counter => counterObserver.observe(counter));
+
+        // Phone mask
+        const phoneInput = document.getElementById('phoneInput');
+        phoneInput.addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 11) value = value.slice(0, 11);
+            
+            if (value.length > 0) value = '(' + value;
+            if (value.length > 3) value = value.slice(0, 3) + ') ' + value.slice(3);
+            if (value.length > 6) value = value.slice(0, 6) + ' ' + value.slice(6);
+            if (value.length > 11) value = value.slice(0, 11) + '-' + value.slice(11);
+            
+            e.target.value = value;
+        });
+
+        // Form submit
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const btn = contactForm.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-check mr-2"></i> Mensagem Enviada';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                contactForm.reset();
+            }, 3000);
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
